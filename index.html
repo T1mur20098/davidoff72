@@ -1,0 +1,3679 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <!-- Закрывает демо от индексации в Яндексе и Google (УДАЛИТЕ после переноса на постоянный домен клиента) -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Заголовок и описание страницы -->
+  <title>Davidoff72 — Натяжные потолки в Тюмени (демо-концепт)</title>
+  <meta name="description" content="Рабочий концепт сайта для Davidoff72: онлайн-калькулятор стоимости, сцены освещения, срочный слив воды и отзывы из 2ГИС.">
+  <meta name="theme-color" content="#151412">
+
+  <!-- Превью ссылки для Telegram, WhatsApp и ВК (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Davidoff72">
+  <meta property="og:title" content="Davidoff72 — Натяжные потолки в Тюмени (демо-концепт)">
+  <meta property="og:description" content="Калькулятор стоимости, переключение сцен освещения, вызов на срочный слив воды и реальные отзывы из 2ГИС.">
+  <!-- При желании раскомментируйте и укажите свой итоговый адрес и картинку preview.jpg (1200x630):
+  <meta property="og:url" content="https://ВАША-ССЫЛКА/">
+  <meta property="og:image" content="https://ВАША-ССЫЛКА/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Davidoff72 — Натяжные потолки в Тюмени (демо-концепт)">
+  <meta name="twitter:description" content="Калькулятор стоимости, сцены освещения и срочный слив воды — рабочий демо-концепт.">
+  <meta name="twitter:image" content="https://ВАША-ССЫЛКА/preview.jpg">
+  -->
+
+  <!-- Шрифтовая пара с плавным системным фоллбэком (сайт работает мгновенно даже без Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Включаем плавное появление блоков только при работающем JS (защита от пустых секций) -->
+  <script>document.documentElement.classList.add('js-ready');</script>
+
+  <!-- Структурированные данные LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Davidoff72 — Натяжные потолки",
+    "description": "Выездная служба монтажа натяжных потолков, срочный слив воды, разводка электрики и уборка после ремонта в Тюмени.",
+    "telephone": "+7-345-274-44-51",
+    "email": "davidoffpotolki72@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Коммунаров, 26",
+      "addressLocality": "Тюмень",
+      "addressCountry": "RU"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "53",
+      "bestRating": "5"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --surface: #FFFFFF;
+      --surface-alt: #F1EFEA;
+      --dark: #111110;
+      --dark-card: #1A1917;
+      --ink: #151412;
+      --ink-muted: #5E5B55;
+      --ink-subtle: #8C8880;
+      --line: rgba(21, 20, 18, 0.10);
+      --line-strong: rgba(21, 20, 18, 0.22);
+      --line-dark: rgba(255, 255, 255, 0.12);
+      --accent-ring: conic-gradient(from 180deg, #E11D74, #F97316, #FACC15, #F97316, #E11D74);
+      --accent-warm: #C2532F;
+      --ok: #256E4B;
+      --err: #B42318;
+      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --shadow-soft: 0 18px 48px -24px rgba(21, 20, 18, 0.14);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --container: 1220px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: clip;
+    }
+
+    @media (max-width: 767px) {
+      body {
+        padding-bottom: calc(82px + env(safe-area-inset-bottom));
+      }
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 32px));
+      margin-inline: auto;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        width: min(var(--container), calc(100% - 64px));
+      }
+    }
+
+    /* Typography helpers */
+    .serif {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.55;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 112px 0;
+      }
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+
+    @media (min-width: 900px) {
+      .section-head.row {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 4.4vw, 3.6rem);
+      line-height: 1.04;
+      font-weight: 500;
+      letter-spacing: -0.025em;
+      margin: 0;
+    }
+
+    .section-title em {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .section-lead {
+      max-width: 460px;
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    /* Demo Notice Bar */
+    .demo-ribbon {
+      background: var(--dark);
+      color: rgba(255, 255, 255, 0.84);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-align: center;
+      padding: 8px 14px;
+      position: relative;
+      z-index: 65;
+    }
+
+    /* Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background: var(--ink);
+      z-index: 100;
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 24px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      transition: transform 0.25s var(--ease), background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: #2C2A26;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background: rgba(21, 20, 18, 0.04);
+    }
+
+    .btn-light {
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+
+    .btn-light:hover {
+      background: var(--surface-alt);
+    }
+
+    .btn-urgent {
+      background: #FFFFFF;
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .btn-urgent .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-warm);
+      flex-shrink: 0;
+      animation: pulseDot 2s infinite;
+    }
+
+    .btn-urgent:hover {
+      border-color: var(--accent-warm);
+      color: var(--accent-warm);
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(194, 83, 47, 0.45); }
+      50% { box-shadow: 0 0 0 6px rgba(194, 83, 47, 0); }
+    }
+
+    /* Brand Logo with rotating sunset gradient ring */
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-ring-wrap {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      padding: 2px;
+      background: var(--accent-ring);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      animation: spinRing 16s linear infinite;
+    }
+
+    .brand-core {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--surface);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.04em;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-name span {
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-subtle);
+      margin-top: 2px;
+    }
+
+    @keyframes spinRing {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(248, 247, 244, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+    }
+
+    .header.scrolled {
+      border-bottom-color: var(--line);
+      background: rgba(248, 247, 244, 0.96);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      height: 74px;
+    }
+
+    .nav {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    @media (min-width: 980px) {
+      .nav { display: flex; }
+    }
+
+    .nav a {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 0.2s var(--ease);
+    }
+
+    .nav a:hover {
+      color: var(--ink);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-phone {
+      display: none;
+      flex-direction: column;
+      align-items: flex-end;
+      line-height: 1.2;
+    }
+
+    @media (min-width: 680px) {
+      .header-phone { display: flex; }
+    }
+
+    .header-phone a {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .header-phone span {
+      font-size: 11px;
+      color: var(--ink-subtle);
+    }
+
+    .header-cta {
+      display: none;
+    }
+
+    @media (min-width: 980px) {
+      .header-cta { display: inline-flex; min-height: 40px; padding: 0 18px; font-size: 13px; }
+    }
+
+    .burger {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      display: grid;
+      place-items: center;
+      padding: 0;
+    }
+
+    @media (min-width: 980px) {
+      .burger { display: none; }
+    }
+
+    /* Mobile Drawer */
+    .drawer {
+      position: fixed;
+      inset: 0;
+      z-index: 110;
+      visibility: hidden;
+      pointer-events: none;
+      transition: visibility 0.3s var(--ease);
+    }
+
+    .drawer.open {
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .drawer-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(17, 17, 16, 0.45);
+      opacity: 0;
+      transition: opacity 0.3s var(--ease);
+    }
+
+    .drawer.open .drawer-backdrop {
+      opacity: 1;
+    }
+
+    .drawer-panel {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(340px, 88vw);
+      background: var(--bg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transform: translateX(100%);
+      transition: transform 0.35s var(--ease);
+      border-left: 1px solid var(--line);
+    }
+
+    .drawer.open .drawer-panel {
+      transform: translateX(0);
+    }
+
+    .drawer-links {
+      display: flex;
+      flex-direction: column;
+      margin-top: 28px;
+    }
+
+    .drawer-links a {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--font-serif);
+      font-size: 28px;
+      line-height: 1.1;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 36px 0 64px;
+    }
+
+    @media (min-width: 980px) {
+      .hero {
+        padding: 56px 0 88px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1.06fr 0.94fr;
+        gap: 56px;
+      }
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .pill strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.85rem, 6vw, 5.15rem);
+      line-height: 0.96;
+      letter-spacing: -0.03em;
+      font-weight: 500;
+      margin: 0 0 24px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-text {
+      margin: 0 0 32px;
+      max-width: 520px;
+      font-size: 16px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-foot {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Hero Interactive Lighting Stage */
+    .stage-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .stage-viewport {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3.35;
+      background: #1B1A18;
+      transition: background 0.55s var(--ease);
+    }
+
+    .stage-svg {
+      width: 100%;
+      height: 100%;
+      transition: filter 0.55s var(--ease);
+    }
+
+    .stage-label {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .stage-chip {
+      background: rgba(17, 17, 16, 0.62);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .stage-controls {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 520px) {
+      .stage-controls {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .scene-btn {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: left;
+      transition: background-color 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease);
+    }
+
+    .scene-btn span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-subtle);
+      margin-bottom: 2px;
+    }
+
+    .scene-btn strong {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .scene-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .scene-btn.active span {
+      color: rgba(255, 255, 255, 0.64);
+    }
+
+    /* Lighting Scene States */
+    .stage-viewport[data-scene="warm"] .l-warm { opacity: 1; }
+    .stage-viewport[data-scene="warm"] .l-day { opacity: 0; }
+    .stage-viewport[data-scene="warm"] .l-lines { opacity: 0.15; }
+    .stage-viewport[data-scene="warm"] .l-cove { opacity: 0.9; }
+    .stage-viewport[data-scene="warm"] .room-wall { fill: #2B2520; }
+    .stage-viewport[data-scene="warm"] .room-ceiling { fill: #3E342A; }
+
+    .stage-viewport[data-scene="day"] .l-warm { opacity: 0.2; }
+    .stage-viewport[data-scene="day"] .l-day { opacity: 1; }
+    .stage-viewport[data-scene="day"] .l-lines { opacity: 0; }
+    .stage-viewport[data-scene="day"] .l-cove { opacity: 0.35; }
+    .stage-viewport[data-scene="day"] .room-wall { fill: #E6E3DC; }
+    .stage-viewport[data-scene="day"] .room-ceiling { fill: #F7F5F0; }
+
+    .stage-viewport[data-scene="lines"] .l-warm { opacity: 0; }
+    .stage-viewport[data-scene="lines"] .l-day { opacity: 0.25; }
+    .stage-viewport[data-scene="lines"] .l-lines { opacity: 1; }
+    .stage-viewport[data-scene="lines"] .l-cove { opacity: 0.2; }
+    .stage-viewport[data-scene="lines"] .room-wall { fill: #202226; }
+    .stage-viewport[data-scene="lines"] .room-ceiling { fill: #2E3136; }
+
+    .stage-viewport[data-scene="cove"] .l-warm { opacity: 0.45; }
+    .stage-viewport[data-scene="cove"] .l-day { opacity: 0; }
+    .stage-viewport[data-scene="cove"] .l-lines { opacity: 0; }
+    .stage-viewport[data-scene="cove"] .l-cove { opacity: 1; }
+    .stage-viewport[data-scene="cove"] .room-wall { fill: #1D1B1A; }
+    .stage-viewport[data-scene="cove"] .room-ceiling { fill: #2A2523; }
+
+    .stage-svg .anim-layer {
+      transition: opacity 0.6s var(--ease), fill 0.6s var(--ease);
+    }
+
+    /* Metrics Strip */
+    .metrics {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 900px) {
+      .metrics-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .metric-item {
+      padding: 28px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .metric-item:nth-child(odd) {
+      border-right: 1px solid var(--line);
+    }
+
+    @media (min-width: 900px) {
+      .metric-item {
+        border-bottom: 0;
+        border-right: 1px solid var(--line);
+        padding: 34px 22px;
+      }
+      .metric-item:last-child {
+        border-right: 0;
+      }
+    }
+
+    .metric-num {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 3.2vw, 3rem);
+      line-height: 1;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .metric-label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    /* Bento Grid Services */
+    .bento {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .bento {
+        grid-template-columns: repeat(6, 1fr);
+      }
+      .b-span-4 { grid-column: span 4; }
+      .b-span-2 { grid-column: span 2; }
+      .b-span-3 { grid-column: span 3; }
+    }
+
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    }
+
+    .bento-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--line-strong);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .bento-card.dark {
+      background: var(--dark);
+      color: #FFFFFF;
+      border-color: var(--line-dark);
+    }
+
+    .bento-card.dark .bento-desc,
+    .bento-card.dark .bento-index {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .bento-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .bento-index {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-subtle);
+      letter-spacing: 0.08em;
+    }
+
+    .bento-price {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .bento-card.dark .bento-price {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+    }
+
+    .bento-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 2.3vw, 2.05rem);
+      line-height: 1.08;
+      margin: 0 0 10px;
+      font-weight: 500;
+    }
+
+    .bento-desc {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .bento-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .bento-card.dark .bento-foot {
+      border-top-color: var(--line-dark);
+    }
+
+    /* Dark Comparison Slider Section */
+    .dark-section {
+      background: var(--dark);
+      color: #FFFFFF;
+      padding: 88px 0;
+    }
+
+    @media (min-width: 768px) {
+      .dark-section {
+        padding: 116px 0;
+      }
+    }
+
+    .dark-section .eyebrow {
+      color: rgba(255, 255, 255, 0.56);
+    }
+
+    .dark-section .section-lead {
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .compare-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 48px;
+      }
+    }
+
+    .compare-wrap {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 16 / 11;
+      border: 1px solid var(--line-dark);
+      background: #1C1B19;
+      user-select: none;
+      touch-action: none;
+      cursor: ew-resize;
+    }
+
+    .compare-layer {
+      position: absolute;
+      inset: 0;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .compare-bad {
+      background: linear-gradient(155deg, #272321 0%, #171514 100%);
+    }
+
+    .compare-good {
+      background: linear-gradient(155deg, #F3F0EA 0%, #DCD7CD 100%);
+      color: var(--ink);
+      clip-path: inset(0 50% 0 0);
+    }
+
+    .compare-badge {
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .compare-bad .compare-badge {
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.86);
+      align-self: flex-end;
+    }
+
+    .compare-good .compare-badge {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .compare-visual {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      padding: 12px 0;
+    }
+
+    .compare-caption {
+      font-size: 13px;
+      line-height: 1.45;
+      max-width: 240px;
+    }
+
+    .compare-bad .compare-caption {
+      margin-left: auto;
+      text-align: right;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .compare-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background: #FFFFFF;
+      transform: translateX(-50%);
+      pointer-events: none;
+      box-shadow: 0 0 18px rgba(0, 0, 0, 0.45);
+    }
+
+    .compare-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      font-family: var(--font-mono);
+      font-size: 14px;
+    }
+
+    .compare-range {
+      width: 100%;
+      margin-top: 14px;
+      accent-color: #FFFFFF;
+      cursor: pointer;
+    }
+
+    .compare-points {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .compare-point {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line-dark);
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+    }
+
+    .compare-point:first-child {
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .compare-point .num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.48);
+      padding-top: 3px;
+    }
+
+    .compare-point h3 {
+      margin: 0 0 4px;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .compare-point p {
+      margin: 0;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* Calculator */
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+      box-shadow: var(--shadow-soft);
+    }
+
+    @media (min-width: 960px) {
+      .calc-card {
+        grid-template-columns: 1.25fr 0.75fr;
+      }
+    }
+
+    .calc-body {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    @media (min-width: 768px) {
+      .calc-body {
+        padding: 40px;
+      }
+    }
+
+    .calc-group-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 12px;
+      gap: 12px;
+    }
+
+    .calc-group-title label,
+    .calc-group-title span.label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .area-readout {
+      font-family: var(--font-serif);
+      font-size: 32px;
+      line-height: 1;
+      font-weight: 500;
+    }
+
+    .range-input {
+      width: 100%;
+      height: 4px;
+      background: var(--surface-alt);
+      border-radius: 999px;
+      accent-color: var(--ink);
+      cursor: pointer;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .preset-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      font-size: 12px;
+      transition: background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+    }
+
+    .preset-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .option-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .option-grid.cols-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .option-grid.cols-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .opt-btn {
+      text-align: left;
+      padding: 13px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      transition: all 0.2s var(--ease);
+    }
+
+    .opt-btn strong {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .opt-btn span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-subtle);
+    }
+
+    .opt-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .opt-btn.active span {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .steppers {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .steppers {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .stepper-box {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .stepper-label {
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.3;
+    }
+
+    .stepper-ctrl {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .stepper-ctrl button {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      font-size: 16px;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+    }
+
+    .stepper-ctrl output {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      min-width: 24px;
+      text-align: center;
+    }
+
+    .checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .check-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .check-chip input {
+      accent-color: var(--ink);
+      width: 16px;
+      height: 16px;
+      margin: 0;
+    }
+
+    .calc-summary {
+      background: var(--dark);
+      color: #FFFFFF;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .calc-summary {
+        padding: 40px 36px;
+      }
+    }
+
+    .calc-total-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.56);
+      margin-bottom: 10px;
+    }
+
+    .calc-total {
+      font-family: var(--font-serif);
+      font-size: clamp(2.6rem, 4.4vw, 3.6rem);
+      line-height: 1;
+      font-weight: 500;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .calc-total.pulse {
+      opacity: 0.65;
+      transform: translateY(-2px);
+    }
+
+    .calc-breakdown {
+      margin: 22px 0 0;
+      padding: 18px 0;
+      border-top: 1px solid var(--line-dark);
+      border-bottom: 1px solid var(--line-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .calc-breakdown div {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .calc-breakdown span:last-child {
+      font-family: var(--font-mono);
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+
+    .calc-note {
+      margin: 14px 0 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* Portfolio */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .filter-tab {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: all 0.2s var(--ease);
+    }
+
+    .filter-tab.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 640px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 980px) {
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .work-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s var(--ease);
+    }
+
+    .work-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--line-strong);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .work-card.hidden {
+      display: none;
+    }
+
+    .work-thumb {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--surface-alt);
+      position: relative;
+    }
+
+    .work-thumb svg {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.5s var(--ease);
+    }
+
+    .work-card:hover .work-thumb svg {
+      transform: scale(1.04);
+    }
+
+    .work-body {
+      padding: 18px 20px 20px;
+    }
+
+    .work-meta {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-subtle);
+      margin-bottom: 6px;
+    }
+
+    .work-title {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.12;
+      margin: 0 0 6px;
+    }
+
+    .work-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .review-stars {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 22px;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .review-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+    }
+
+    .review-author {
+      font-weight: 600;
+    }
+
+    .review-date {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-subtle);
+    }
+
+    /* FAQ */
+    .faq-list {
+      border-top: 1px solid var(--line);
+      max-width: 860px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 22px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      text-align: left;
+      font-family: var(--font-serif);
+      font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .faq-plus {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 16px;
+      flex-shrink: 0;
+      transition: transform 0.3s var(--ease), background-color 0.3s var(--ease), color 0.3s var(--ease);
+    }
+
+    .faq-item.open .faq-plus {
+      transform: rotate(45deg);
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s var(--ease);
+    }
+
+    .faq-item.open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel > div {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      margin: 0;
+      padding: 0 40px 24px 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+      line-height: 1.65;
+    }
+
+    /* Contacts & Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 960px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+    }
+
+    .contact-card, .form-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    @media (min-width: 768px) {
+      .contact-card, .form-card {
+        padding: 36px;
+      }
+    }
+
+    .contact-row {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .contact-row small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-subtle);
+      margin-bottom: 4px;
+    }
+
+    .contact-row .val {
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    .copy-mini {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.2s var(--ease);
+    }
+
+    .copy-mini:hover {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
+    }
+
+    .map-box {
+      margin-top: 22px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      position: relative;
+      background: #EFECE6;
+      aspect-ratio: 16 / 9;
+    }
+
+    .map-link {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .map-pin {
+      transform-origin: 240px 140px;
+      animation: mapPulse 2.4s ease-out infinite;
+    }
+
+    @keyframes mapPulse {
+      0% { transform: scale(0.9); opacity: 0.8; }
+      70% { transform: scale(2.1); opacity: 0; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+
+    .form-field {
+      margin-bottom: 16px;
+    }
+
+    .form-field label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 7px;
+    }
+
+    .input {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      font-size: 15px;
+      transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+    }
+
+    .input:focus {
+      outline: none;
+      border-color: var(--ink);
+      background: var(--surface);
+    }
+
+    textarea.input {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .calc-attached {
+      display: none;
+      background: var(--surface-alt);
+      border: 1px dashed var(--line-strong);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .calc-attached.show {
+      display: block;
+    }
+
+    .calc-attached button {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      background: transparent;
+      border: 0;
+      font-size: 18px;
+      color: var(--ink-muted);
+      padding: 2px 6px;
+    }
+
+    .consent {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+      line-height: 1.45;
+    }
+
+    .consent input {
+      margin-top: 2px;
+      accent-color: var(--ink);
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .consent button {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      text-decoration: underline;
+      color: var(--ink);
+      font-size: inherit;
+    }
+
+    .form-err {
+      font-size: 12.5px;
+      color: var(--err);
+      margin: -8px 0 14px;
+      display: none;
+    }
+
+    .form-err.show {
+      display: block;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--line);
+      padding: 40px 0 48px;
+      background: var(--bg);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Fixed Mobile Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 90;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 10px 14px max(12px, env(safe-area-inset-bottom));
+      background: rgba(248, 247, 244, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--line);
+      pointer-events: auto;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-bar {
+        display: none;
+      }
+    }
+
+    .mobile-bar .btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 14px;
+      font-size: 14px;
+    }
+
+    .mobile-bar .btn svg,
+    .mobile-bar .btn span {
+      pointer-events: none;
+    }
+
+    /* Modals & Bottom Sheet */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s var(--ease), visibility 0.25s var(--ease);
+    }
+
+    .modal.sheet {
+      align-items: flex-end;
+      padding: 0;
+    }
+
+    .modal.open {
+      visibility: visible;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(17, 17, 16, 0.56);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-card {
+      position: relative;
+      z-index: 2;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      width: min(500px, 100%);
+      max-height: 90vh;
+      overflow-y: auto;
+      transform: translateY(16px);
+      transition: transform 0.3s var(--ease);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+    }
+
+    .modal.sheet .modal-card {
+      width: 100%;
+      max-width: 520px;
+      border-radius: 26px 26px 0 0;
+      padding: 22px 22px max(26px, env(safe-area-inset-bottom));
+      transform: translateY(100%);
+    }
+
+    .modal.open .modal-card {
+      transform: translateY(0);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      line-height: 1.1;
+      margin: 0 36px 8px 0;
+      font-weight: 500;
+    }
+
+    .tg-bubble {
+      background: #F0F5F9;
+      border: 1px solid #D5E2EE;
+      border-radius: 16px 16px 16px 4px;
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      color: #16222E;
+      margin: 16px 0 20px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 96px;
+      transform: translate(-50%, 14px);
+      background: var(--ink);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      z-index: 150;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), visibility 0.25s var(--ease);
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.24);
+    }
+
+    @media (min-width: 768px) {
+      .toast {
+        bottom: 24px;
+      }
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    /* Reveal animation — progressive enhancement (only hidden when .js-ready is active) */
+    html.js-ready .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    html.js-ready .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .brand-ring, .map-pin, .btn-urgent .dot { animation: none; }
+      html.js-ready .reveal { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Demo ribbon -->
+  <div class="demo-ribbon">
+    Демо-концепт сайта для Davidoff72 · цены на доп. опции и приём заявок работают в тестовом режиме
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Davidoff72 — на главную">
+        <span class="brand-ring-wrap" aria-hidden="true">
+          <span class="brand-ring"></span>
+          <span class="brand-core">D</span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Davidoff<span>72</span></span>
+          <span class="brand-sub">Натяжные потолки · Тюмень</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#compare">Стандарт</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-phone">
+          <a href="tel:+73452744451" data-phone-link="true">+7 (3452) 74-44-51</a>
+          <span>ул. Коммунаров, 26</span>
+        </div>
+        <a href="#calculator" class="btn btn-primary header-cta">Рассчитать</a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8"></line>
+            <line x1="4" y1="16" x2="20" y2="16"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="mono" style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-subtle);">Меню</span>
+          <button type="button" class="modal-close" style="position:static;" data-close-drawer aria-label="Закрыть меню">×</button>
+        </div>
+        <div class="drawer-links">
+          <a href="#services" data-close-drawer>Услуги</a>
+          <a href="#compare" data-close-drawer>Стандарт монтажа</a>
+          <a href="#calculator" data-close-drawer>Калькулятор</a>
+          <a href="#portfolio" data-close-drawer>Примеры работ</a>
+          <a href="#reviews" data-close-drawer>Отзывы 2ГИС</a>
+          <a href="#contacts" data-close-drawer>Контакты</a>
+        </div>
+      </div>
+      <div>
+        <a href="tel:+73452744451" data-phone-link="true" class="mono" style="display:block;font-size:18px;font-weight:500;margin-bottom:12px;">+7 (3452) 74-44-51</a>
+        <button type="button" class="btn btn-primary" style="width:100%;" data-open-modal="urgentModal" data-close-drawer>Срочный слив воды</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-meta">
+            <span class="pill">2ГИС <strong>5,0 ★</strong> · 53 отзыва</span>
+            <span class="pill"><strong>91 фото</strong> реальных объектов</span>
+            <span class="pill">Выездная служба · Тюмень</span>
+          </div>
+
+          <h1 class="hero-title">
+            Потолки, где <em>важна</em> точность до 1,5 см
+          </h1>
+
+          <p class="hero-text">
+            Выездной монтаж натяжных потолков, разводка электрики, уборка пыли и срочный слив воды по Тюмени и пригороду. Работаем по договору с гарантией 100% на материал и монтаж — без лишних слов и затягивания сроков.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#calculator" class="btn btn-primary">
+              Рассчитать стоимость
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn-urgent" data-open-modal="urgentModal">
+              <span class="dot" aria-hidden="true"></span>
+              Срочный слив воды
+            </button>
+          </div>
+
+          <div class="hero-foot">
+            <span>✓ Замер и расчёт на месте</span>
+            <span>✓ Алюминиевый профиль 1,5 см</span>
+            <span>✓ Договор и печать</span>
+          </div>
+        </div>
+
+        <!-- Interactive 4-Scene Lighting Simulator -->
+        <div class="stage-card">
+          <div class="stage-viewport" id="stageViewport" data-scene="warm">
+            <div class="stage-label">
+              <span class="stage-chip" id="sceneLabel">Тёплый вечер · 2700K</span>
+              <span class="stage-chip">Интерактив</span>
+            </div>
+
+            <svg class="stage-svg" viewBox="0 0 640 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Симулятор сцен освещения натяжного потолка">
+              <defs>
+                <radialGradient id="glowWarm" cx="50%" cy="18%" r="72%">
+                  <stop offset="0%" stop-color="#FFE1B2" stop-opacity="0.92"/>
+                  <stop offset="50%" stop-color="#E7A65E" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#1B1A18" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="glowDay" cx="50%" cy="12%" r="85%">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+                  <stop offset="65%" stop-color="#F1F4F8" stop-opacity="0.45"/>
+                  <stop offset="100%" stop-color="#D8D4CC" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="coveGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FFDCA8" stop-opacity="0.95"/>
+                  <stop offset="100%" stop-color="#FFDCA8" stop-opacity="0"/>
+                </linearGradient>
+                <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="8" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+
+              <!-- Walls -->
+              <rect class="room-wall anim-layer" x="0" y="0" width="640" height="536" fill="#2B2520"/>
+              <!-- Side perspective walls -->
+              <polygon points="0,0 110,126 110,418 0,536" fill="#000" opacity="0.16"/>
+              <polygon points="640,0 530,126 530,418 640,536" fill="#000" opacity="0.16"/>
+
+              <!-- Ceiling polygon -->
+              <polygon class="room-ceiling anim-layer" points="0,0 640,0 530,126 110,126" fill="#3E342A"/>
+
+              <!-- Cove glowing strip -->
+              <g class="l-cove anim-layer" opacity="0.9">
+                <polygon points="106,124 534,124 534,168 106,168" fill="url(#coveGrad)" opacity="0.5"/>
+                <line x1="108" y1="126" x2="532" y2="126" stroke="#FFE9C2" stroke-width="4" filter="url(#softGlow)"/>
+                <line x1="0" y1="2" x2="108" y2="126" stroke="#FFE9C2" stroke-width="3" opacity="0.65"/>
+                <line x1="640" y1="2" x2="532" y2="126" stroke="#FFE9C2" stroke-width="3" opacity="0.65"/>
+              </g>
+
+              <!-- Warm ambient wash -->
+              <rect class="l-warm anim-layer" x="0" y="0" width="640" height="536" fill="url(#glowWarm)" opacity="1"/>
+
+              <!-- Daylight wash -->
+              <rect class="l-day anim-layer" x="0" y="0" width="640" height="536" fill="url(#glowDay)" opacity="0"/>
+
+              <!-- Graphic light lines -->
+              <g class="l-lines anim-layer" opacity="0.15">
+                <line x1="185" y1="14" x2="215" y2="112" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" filter="url(#softGlow)"/>
+                <line x1="455" y1="14" x2="425" y2="112" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" filter="url(#softGlow)"/>
+                <line x1="255" y1="62" x2="385" y2="62" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" filter="url(#softGlow)"/>
+                <line x1="185" y1="14" x2="215" y2="112" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+                <line x1="455" y1="14" x2="425" y2="112" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+                <line x1="255" y1="62" x2="385" y2="62" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              </g>
+
+              <!-- Recessed spotlights -->
+              <g class="l-warm anim-layer" opacity="1">
+                <ellipse cx="170" cy="70" rx="14" ry="5" fill="#FFF7E6"/>
+                <ellipse cx="320" cy="54" rx="15" ry="5.5" fill="#FFF7E6"/>
+                <ellipse cx="470" cy="70" rx="14" ry="5" fill="#FFF7E6"/>
+              </g>
+
+              <!-- Floor -->
+              <polygon points="0,536 110,418 530,418 640,536" fill="#181614" opacity="0.45"/>
+
+              <!-- Minimal architectural sofa & table -->
+              <rect x="176" y="348" width="288" height="74" rx="16" fill="#1E1C1A" opacity="0.72"/>
+              <rect x="192" y="324" width="256" height="44" rx="12" fill="#292623" opacity="0.78"/>
+              <rect x="248" y="438" width="144" height="14" rx="7" fill="#151412" opacity="0.55"/>
+              <rect x="292" y="452" width="56" height="22" rx="4" fill="#151412" opacity="0.45"/>
+
+              <!-- Decorative wall frames -->
+              <rect x="210" y="196" width="96" height="106" rx="4" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+              <rect x="334" y="196" width="96" height="106" rx="4" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+              <circle cx="258" cy="249" r="24" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+              <line x1="354" y1="224" x2="410" y2="274" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+            </svg>
+          </div>
+
+          <div class="stage-controls" role="group" aria-label="Сцены освещения">
+            <button type="button" class="scene-btn active" data-scene-target="warm" data-scene-label="Тёплый вечер · 2700K">
+              <span>01</span>
+              <strong>Тёплый вечер</strong>
+            </button>
+            <button type="button" class="scene-btn" data-scene-target="day" data-scene-label="Дневной белый · 4500K">
+              <span>02</span>
+              <strong>Дневной свет</strong>
+            </button>
+            <button type="button" class="scene-btn" data-scene-target="lines" data-scene-label="Световые линии · Графика">
+              <span>03</span>
+              <strong>Световые линии</strong>
+            </button>
+            <button type="button" class="scene-btn" data-scene-target="cove" data-scene-label="Парящий контур · Подсветка">
+              <span>04</span>
+              <strong>Парящий</strong>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics" aria-label="Ключевые показатели Davidoff72">
+      <div class="container metrics-grid">
+        <div class="metric-item reveal">
+          <div class="metric-num"><span class="countup" data-target="5.0" data-decimals="1">5,0</span></div>
+          <div class="metric-label">Средняя оценка<br>клиентов в 2ГИС</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-num"><span class="countup" data-target="53" data-decimals="0">53</span></div>
+          <div class="metric-label">Живых отзыва<br>жителей Тюмени</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-num"><span class="countup" data-target="91" data-decimals="0">91</span></div>
+          <div class="metric-label">Реальных фото<br>объектов в карточке</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-num"><span class="countup" data-target="1.5" data-decimals="1">1,5</span> см</div>
+          <div class="metric-label">Минимальный отступ<br>алюминиевого профиля</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-num"><span class="countup" data-target="70" data-decimals="0">70</span> ₽</div>
+          <div class="metric-label">Уборка пыли после<br>монтажа (за м²)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES (Bento Grid) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head row reveal">
+          <div>
+            <span class="eyebrow">Услуги</span>
+            <h2 class="section-title">Всё под ключ — <em>от замера</em> до чистых полов</h2>
+          </div>
+          <p class="section-lead">«Мы тянем потолки, а не деньги». Честный расчёт на месте, бережное отношение к мебели и аккуратный монтаж в срок.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card b-span-4 reveal">
+            <div>
+              <div class="bento-top">
+                <span class="bento-index">01 · ОСНОВНОЕ НАПРАВЛЕНИЕ</span>
+                <span class="bento-price">от 300 ₽/м²</span>
+              </div>
+              <h3 class="bento-title" style="margin-top:24px;">Установка натяжных потолков</h3>
+              <p class="bento-desc">Матовые, сатиновые, глянцевые и тканевые полотна. Используем прочный алюминиевый профиль с отступом всего 1,5 см — потолки не «съедают» высоту комнаты. Работаем по договору с гарантией 100% на монтаж и материал.</p>
+            </div>
+            <div class="bento-foot">
+              <span>Монтаж без газа · Экспресс-сроки</span>
+              <a href="#calculator">Рассчитать →</a>
+            </div>
+          </article>
+
+          <article class="bento-card dark b-span-2 reveal">
+            <div>
+              <div class="bento-top">
+                <span class="bento-index">02 · АВАРИЙНЫЙ ВЫЕЗД</span>
+                <span class="bento-price">до 80 м²</span>
+              </div>
+              <h3 class="bento-title" style="margin-top:24px;">Срочный слив воды</h3>
+              <p class="bento-desc">Затопили соседи? Оперативно приедем, аккуратно сольём воду, найдём место протечки и поможем с оформлением акта для управляющей компании.</p>
+            </div>
+            <div class="bento-foot">
+              <span>Без фразы «не получится»</span>
+              <button type="button" style="background:transparent;border:0;color:#fff;font-weight:600;padding:0;" data-open-modal="urgentModal">Вызвать →</button>
+            </div>
+          </article>
+
+          <article class="bento-card b-span-3 reveal">
+            <div>
+              <div class="bento-top">
+                <span class="bento-index">03 · ОСВЕЩЕНИЕ</span>
+                <span class="bento-price">по смете</span>
+              </div>
+              <h3 class="bento-title" style="margin-top:20px;">Разводка электрики и свет</h3>
+              <p class="bento-desc">Точечные светильники, центровка люстры, световые линии и парящая подсветка по периметру. Заранее продумываем вывод кабелей и закладные под шкафы.</p>
+            </div>
+            <div class="bento-foot">
+              <span>Точная разметка до монтажа</span>
+              <a href="#portfolio">Смотреть →</a>
+            </div>
+          </article>
+
+          <article class="bento-card b-span-3 reveal">
+            <div>
+              <div class="bento-top">
+                <span class="bento-index">04 · ЧИСТОТА</span>
+                <span class="bento-price">70 ₽/м²</span>
+              </div>
+              <h3 class="bento-title" style="margin-top:20px;">Уборка пыли после ремонта</h3>
+              <p class="bento-desc">Уберёмся как дома, чтобы после монтажа у вас остался спокойный выходной с семьёй вместо генеральной уборки и строительной пыли.</p>
+            </div>
+            <div class="bento-foot">
+              <span>Бережное отношение к ремонту</span>
+              <a href="#calculator">Добавить в смету →</a>
+            </div>
+          </article>
+
+          <article class="bento-card b-span-3 reveal">
+            <div>
+              <div class="bento-top">
+                <span class="bento-index">05 · ВЫЕЗД</span>
+                <span class="bento-price">бесплатно</span>
+              </div>
+              <h3 class="bento-title" style="margin-top:20px;">Замер и расчёт на месте</h3>
+              <p class="bento-desc">Выезжаем по Тюмени и за город. Привозим образцы материалов, замеряем криволинейные участки, трубы и сразу фиксируем стоимость в договоре.</p>
+            </div>
+            <div class="bento-foot">
+              <span>Никаких скрытых доплат</span>
+              <a href="#contacts">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="bento-card b-span-3 reveal">
+            <div>
+              <div class="bento-top">
+                <span class="bento-index">06 · СЛОЖНЫЕ ЗАДАЧИ</span>
+                <span class="bento-price">под проект</span>
+              </div>
+              <h3 class="bento-title" style="margin-top:20px;">Шумоизоляция и узлы</h3>
+              <p class="bento-desc">Дополнительная шумоизоляция перекрытий, герметизация отверстий под трубы, обход криволинейных участков и монтаж в помещениях со свежей отделкой.</p>
+            </div>
+            <div class="bento-foot">
+              <span>Дизайн-проект потолков</span>
+              <a href="#contacts">Обсудить →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK COMPARISON SECTION -->
+    <section class="dark-section" id="compare">
+      <div class="container">
+        <div class="section-head row reveal">
+          <div>
+            <span class="eyebrow">Стандарт качества</span>
+            <h2 class="section-title">Обычный монтаж <em>vs</em> стандарт Davidoff72</h2>
+          </div>
+          <p class="section-lead">Потяните ползунок, чтобы сравнить подход. Внешний вид потолка напрямую зависит от профиля, который скрыт внутри.</p>
+        </div>
+
+        <div class="compare-grid reveal">
+          <div>
+            <div class="compare-wrap" id="compareWrap">
+              <!-- Bad (background) -->
+              <div class="compare-layer compare-bad">
+                <span class="compare-badge">Обычный монтаж</span>
+                <div class="compare-visual">
+                  <svg viewBox="0 0 360 180" width="320" aria-hidden="true">
+                    <path d="M20 40 L340 40" stroke="rgba(255,255,255,0.22)" stroke-width="2" stroke-dasharray="6 6"/>
+                    <path d="M20 96 Q180 120 340 96" stroke="#9C8E82" stroke-width="5" fill="none"/>
+                    <line x1="60" y1="40" x2="60" y2="104" stroke="#C2532F" stroke-width="2"/>
+                    <text x="72" y="76" fill="#E39D83" font-family="JetBrains Mono, monospace" font-size="13">отступ 5–7 см</text>
+                    <text x="205" y="138" fill="rgba(255,255,255,0.52)" font-family="Manrope, sans-serif" font-size="12">пластиковый багет · щели</text>
+                  </svg>
+                </div>
+                <p class="compare-caption">Дешёвый пластик, заметный провис, строительная пыль и гарантия «только на словах».</p>
+              </div>
+
+              <!-- Good (clipped foreground) -->
+              <div class="compare-layer compare-good" id="compareGood">
+                <span class="compare-badge">Davidoff72</span>
+                <div class="compare-visual">
+                  <svg viewBox="0 0 360 180" width="320" aria-hidden="true">
+                    <path d="M20 40 L340 40" stroke="rgba(21,20,18,0.28)" stroke-width="2" stroke-dasharray="6 6"/>
+                    <path d="M20 62 L340 62" stroke="#151412" stroke-width="5" fill="none"/>
+                    <line x1="60" y1="40" x2="60" y2="62" stroke="#256E4B" stroke-width="2.5"/>
+                    <text x="72" y="56" fill="#256E4B" font-family="JetBrains Mono, monospace" font-size="13" font-weight="500">1,5 см · алюминий</text>
+                    <line x1="20" y1="68" x2="340" y2="68" stroke="rgba(21,20,18,0.16)" stroke-width="1"/>
+                    <text x="22" y="138" fill="#5E5B55" font-family="Manrope, sans-serif" font-size="12">ровная плоскость · договор и печать</text>
+                  </svg>
+                </div>
+                <p class="compare-caption">Алюминиевый профиль 1,5 см, идеальная геометрия и полная чистота после работ.</p>
+              </div>
+
+              <div class="compare-handle" id="compareHandle">
+                <div class="compare-knob" aria-hidden="true">↔</div>
+              </div>
+            </div>
+            <input type="range" min="5" max="95" value="50" class="compare-range" id="compareRange" aria-label="Сравнение обычного монтажа и стандарта Davidoff72">
+          </div>
+
+          <div class="compare-points">
+            <div class="compare-point">
+              <span class="num">01</span>
+              <div>
+                <h3>Жёсткий алюминиевый профиль</h3>
+                <p>Не ведёт со временем, держит натяжение полотна годами и экономит высоту комнаты (всего 1,5 см отступа).</p>
+              </div>
+            </div>
+            <div class="compare-point">
+              <span class="num">02</span>
+              <div>
+                <h3>Слово подкреплено договором</h3>
+                <p>Да, мы отвечаем репутацией, но всегда оформляем официальный договор с печатью и 100% гарантией.</p>
+              </div>
+            </div>
+            <div class="compare-point">
+              <span class="num">03</span>
+              <div>
+                <h3>Без «сюрпризов» после замера</h3>
+                <p>Честно проговариваем стоимость сложных участков, люстр, труб и электрики до начала монтажа.</p>
+              </div>
+            </div>
+            <div class="compare-point">
+              <span class="num">04</span>
+              <div>
+                <h3>Бережно к вашему имуществу</h3>
+                <p>Аккуратно работаем в жилых квартирах, не повреждаем обои и можем выполнить полную уборку пыли после работ.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head row reveal">
+          <div>
+            <span class="eyebrow">Калькулятор</span>
+            <h2 class="section-title">Прикиньте <em>стоимость</em> за 30 секунд</h2>
+          </div>
+          <p class="section-lead">Базовая цена монтажа — от 300 ₽/м², уборка после работ — 70 ₽/м². Итоговая смета зависит от фактуры, углов и освещения и подтверждается на замере.</p>
+        </div>
+
+        <div class="calc-card reveal">
+          <div class="calc-body">
+            <!-- Area -->
+            <div>
+              <div class="calc-group-title">
+                <label for="calcArea">Площадь помещения</label>
+                <span class="area-readout"><span id="areaVal">20</span> м²</span>
+              </div>
+              <input type="range" id="calcArea" class="range-input" min="5" max="150" value="20" step="1">
+              <div class="preset-row">
+                <button type="button" class="preset-btn" data-area="6">Ванная · 6 м²</button>
+                <button type="button" class="preset-btn" data-area="14">Спальня · 14 м²</button>
+                <button type="button" class="preset-btn" data-area="24">Гостиная · 24 м²</button>
+                <button type="button" class="preset-btn" data-area="58">Вся квартира · 58 м²</button>
+              </div>
+            </div>
+
+            <!-- Material -->
+            <div>
+              <div class="calc-group-title">
+                <span class="label">Фактура полотна</span>
+              </div>
+              <div class="option-grid cols-4" id="materialOpts">
+                <button type="button" class="opt-btn active" data-price="300" data-name="Матовый ПВХ">
+                  <strong>Матовый</strong>
+                  <span>300 ₽/м²</span>
+                </button>
+                <button type="button" class="opt-btn" data-price="350" data-name="Сатин ПВХ">
+                  <strong>Сатин</strong>
+                  <span>350 ₽/м²</span>
+                </button>
+                <button type="button" class="opt-btn" data-price="370" data-name="Глянцевый ПВХ">
+                  <strong>Глянец</strong>
+                  <span>370 ₽/м²</span>
+                </button>
+                <button type="button" class="opt-btn" data-price="950" data-name="Тканевый">
+                  <strong>Тканевый</strong>
+                  <span>950 ₽/м²</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Profile -->
+            <div>
+              <div class="calc-group-title">
+                <span class="label">Тип профиля</span>
+              </div>
+              <div class="option-grid cols-3" id="profileOpts">
+                <button type="button" class="opt-btn active" data-mult="0" data-name="Алюминий 1,5 см">
+                  <strong>Алюминий 1,5 см</strong>
+                  <span>включено</span>
+                </button>
+                <button type="button" class="opt-btn" data-mult="280" data-name="Теневой профиль">
+                  <strong>Теневой</strong>
+                  <span>+280 ₽/м.п.</span>
+                </button>
+                <button type="button" class="opt-btn" data-mult="550" data-name="Парящий профиль">
+                  <strong>Парящий с LED</strong>
+                  <span>+550 ₽/м.п.</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Steppers -->
+            <div>
+              <div class="calc-group-title">
+                <span class="label">Углы, свет и обходы</span>
+              </div>
+              <div class="steppers">
+                <div class="stepper-box">
+                  <span class="stepper-label">Углы (4 базово)</span>
+                  <div class="stepper-ctrl">
+                    <button type="button" data-step="corners" data-dir="-1" aria-label="Уменьшить углы">−</button>
+                    <output id="outCorners">4</output>
+                    <button type="button" data-step="corners" data-dir="1" aria-label="Увеличить углы">+</button>
+                  </div>
+                </div>
+                <div class="stepper-box">
+                  <span class="stepper-label">Светильники</span>
+                  <div class="stepper-ctrl">
+                    <button type="button" data-step="spots" data-dir="-1" aria-label="Уменьшить светильники">−</button>
+                    <output id="outSpots">6</output>
+                    <button type="button" data-step="spots" data-dir="1" aria-label="Увеличить светильники">+</button>
+                  </div>
+                </div>
+                <div class="stepper-box">
+                  <span class="stepper-label">Люстры</span>
+                  <div class="stepper-ctrl">
+                    <button type="button" data-step="chandeliers" data-dir="-1" aria-label="Уменьшить люстры">−</button>
+                    <output id="outChandeliers">1</output>
+                    <button type="button" data-step="chandeliers" data-dir="1" aria-label="Увеличить люстры">+</button>
+                  </div>
+                </div>
+                <div class="stepper-box">
+                  <span class="stepper-label">Обходы труб</span>
+                  <div class="stepper-ctrl">
+                    <button type="button" data-step="pipes" data-dir="-1" aria-label="Уменьшить трубы">−</button>
+                    <output id="outPipes">1</output>
+                    <button type="button" data-step="pipes" data-dir="1" aria-label="Увеличить трубы">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Extras -->
+            <div>
+              <div class="calc-group-title">
+                <span class="label">Дополнительные опции</span>
+              </div>
+              <div class="checks">
+                <label class="check-chip">
+                  <input type="checkbox" id="optClean" checked>
+                  <span>Уборка пыли (+70 ₽/м²)</span>
+                </label>
+                <label class="check-chip">
+                  <input type="checkbox" id="optElectric">
+                  <span>Разводка электрики (+2 500 ₽)</span>
+                </label>
+                <label class="check-chip">
+                  <input type="checkbox" id="optSuburb">
+                  <span>Выезд за город (+1 000 ₽)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <aside class="calc-summary">
+            <div>
+              <div class="calc-total-label">Ориентировочная смета</div>
+              <div class="calc-total" id="calcTotal">11 500 ₽</div>
+
+              <div class="calc-breakdown">
+                <div><span>Полотно и монтаж</span><span id="sumBase">6 000 ₽</span></div>
+                <div><span>Профиль</span><span id="sumProfile">0 ₽</span></div>
+                <div><span>Освещение и узлы</span><span id="sumNodes">4 100 ₽</span></div>
+                <div><span>Доп. опции</span><span id="sumExtras">1 400 ₽</span></div>
+              </div>
+
+              <p class="calc-note">
+                * Расчёт носит демонстрационный характер. Точная цена фиксируется на бесплатном замере с учётом реальной геометрии и выбранного производителя полотна.
+              </p>
+            </div>
+
+            <button type="button" class="btn btn-light" style="width:100%;" id="applyCalcBtn">
+              Отправить расчёт на замер
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section" id="portfolio" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+      <div class="container">
+        <div class="section-head row reveal">
+          <div>
+            <span class="eyebrow">Галерея</span>
+            <h2 class="section-title">Примеры <em>решений</em> (в демо — схемы)</h2>
+          </div>
+          <p class="section-lead">После запуска на домене сюда подставляются ваши реальные 91 фото из карточки 2ГИС и архива монтажей.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр работ">
+          <button type="button" class="filter-tab active" data-filter="all">Все</button>
+          <button type="button" class="filter-tab" data-filter="living">Гостиные</button>
+          <button type="button" class="filter-tab" data-filter="light">Свет и линии</button>
+          <button type="button" class="filter-tab" data-filter="bath">Ванные</button>
+          <button type="button" class="filter-tab" data-filter="drain">Слив воды</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="work-card reveal" data-cat="living" data-title="Гостиная со встроенным светом" data-meta="26 м² · Матовый ПВХ · Алюминий 1,5 см" data-info="Ровная матовая плоскость с точечным освещением по периметру и скрытой нишей под карниз. Монтаж выполнен за один день.">
+            <div class="work-thumb">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="300" fill="#EAE6DF"/>
+                <polygon points="0,0 400,0 330,78 70,78" fill="#FAF8F4"/>
+                <ellipse cx="130" cy="44" rx="10" ry="3.5" fill="#F0B86A"/>
+                <ellipse cx="200" cy="36" rx="11" ry="3.5" fill="#F0B86A"/>
+                <ellipse cx="270" cy="44" rx="10" ry="3.5" fill="#F0B86A"/>
+                <polygon points="0,300 70,235 330,235 400,300" fill="#D9D3C8"/>
+                <rect x="112" y="188" width="176" height="48" rx="10" fill="#1E1C1A"/>
+                <rect x="128" y="170" width="144" height="28" rx="8" fill="#2E2B27"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span>ГОСТИНАЯ</span><span>26 м²</span></div>
+              <h3 class="work-title">Гостиная со встроенным светом</h3>
+              <p class="work-desc">Матовый ПВХ, алюминиевый профиль 1,5 см.</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card reveal" data-cat="light" data-title="Световые линии в кухне-студии" data-meta="32 м² · Сатин · Световые линии" data-info="Основное и зонирующее освещение без громоздких люстр. Разводка электрики выполнена до натяжки полотна.">
+            <div class="work-thumb">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="300" fill="#1E1E20"/>
+                <polygon points="0,0 400,0 325,84 75,84" fill="#2A2B2E"/>
+                <line x1="115" y1="12" x2="145" y2="74" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+                <line x1="285" y1="12" x2="255" y2="74" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+                <line x1="155" y1="42" x2="245" y2="42" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+                <rect x="85" y="185" width="230" height="54" rx="4" fill="#141415"/>
+                <line x1="150" y1="185" x2="150" y2="239" stroke="rgba(255,255,255,0.12)"/>
+                <line x1="250" y1="185" x2="250" y2="239" stroke="rgba(255,255,255,0.12)"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span>СВЕТ И ЛИНИИ</span><span>32 м²</span></div>
+              <h3 class="work-title">Световые линии в студии</h3>
+              <p class="work-desc">Графичное освещение без потери высоты.</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card reveal" data-cat="bath" data-title="Ванная комната с парящим контуром" data-meta="6 м² · Матовый ПВХ · Влагостойкий свет" data-info="Аккуратный обход плитки и труб, влагозащищённые светильники и мягкая контурная подсветка по стене.">
+            <div class="work-thumb">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="300" fill="#E3E6E8"/>
+                <polygon points="0,0 400,0 320,86 80,86" fill="#F8FAFB"/>
+                <line x1="80" y1="86" x2="320" y2="86" stroke="#FFE3AE" stroke-width="5"/>
+                <rect x="148" y="128" width="104" height="122" rx="52" fill="#CFD5DA" stroke="#FFFFFF" stroke-width="4"/>
+                <line x1="200" y1="250" x2="200" y2="300" stroke="#BCC4CA" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span>ВАННАЯ</span><span>6 м²</span></div>
+              <h3 class="work-title">Ванная с парящим контуром</h3>
+              <p class="work-desc">Работа по керамограниту, обход труб.</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card reveal" data-cat="living" data-title="Спальня с тёплой подсветкой" data-meta="16 м² · Сатин · Центровка люстры" data-info="Мягкий рассеивающий сатин, центровка люстры строго по оси кровати и уборка пыли после монтажа.">
+            <div class="work-thumb">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="300" fill="#322C26"/>
+                <polygon points="0,0 400,0 328,80 72,80" fill="#463D34"/>
+                <line x1="200" y1="30" x2="200" y2="96" stroke="#D9C7AF" stroke-width="2"/>
+                <circle cx="200" cy="108" r="14" fill="#FFE6B8"/>
+                <rect x="108" y="180" width="184" height="72" rx="12" fill="#231F1B"/>
+                <rect x="128" y="168" width="64" height="22" rx="6" fill="#4B433B"/>
+                <rect x="208" y="168" width="64" height="22" rx="6" fill="#4B433B"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span>СПАЛЬНЯ</span><span>16 м²</span></div>
+              <h3 class="work-title">Спальня с тёплым светом</h3>
+              <p class="work-desc">Сатин, центровка люстры, чистый монтаж.</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card reveal" data-cat="drain" data-title="Слив воды после залива" data-meta="22 м² · Оперативный выезд · Акт" data-info="Вода аккуратно слита через отверстие светильника без замены полотна. Найдено место протечки, оказана помощь с актом.">
+            <div class="work-thumb">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="300" fill="#DCE4EC"/>
+                <polygon points="0,0 400,0 325,84 75,84" fill="#F2F6F9"/>
+                <path d="M120 84 Q200 128 280 84" stroke="#6E92B4" stroke-width="3" fill="rgba(110,146,180,0.2)"/>
+                <circle cx="200" cy="160" r="24" fill="none" stroke="#4D7396" stroke-width="2"/>
+                <path d="M200 144 C210 158 214 166 200 174 C186 166 190 158 200 144 Z" fill="#4D7396"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span>СЛИВ ВОДЫ</span><span>АВАРИЙНЫЙ ВЫЕЗД</span></div>
+              <h3 class="work-title">Спасение потолка после залива</h3>
+              <p class="work-desc">Слив воды, поиск протечки и просушка.</p>
+            </div>
+          </button>
+
+          <button type="button" class="work-card reveal" data-cat="light" data-title="Прихожая и коридор" data-meta="11 м² · Матовый ПВХ · Точечный свет" data-info="Равномерная линия из точечных светильников визуально расширяет узкий коридор. Идеальные углы 90°.">
+            <div class="work-thumb">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="400" height="300" fill="#E9E5DE"/>
+                <polygon points="0,0 400,0 290,94 110,94" fill="#FAF9F5"/>
+                <circle cx="200" cy="24" r="5" fill="#151412"/>
+                <circle cx="200" cy="48" r="4.5" fill="#151412"/>
+                <circle cx="200" cy="70" r="4" fill="#151412"/>
+                <rect x="166" y="130" width="68" height="120" fill="#D5CEC3"/>
+              </svg>
+            </div>
+            <div class="work-body">
+              <div class="work-meta"><span>ПРИХОЖАЯ</span><span>11 м²</span></div>
+              <h3 class="work-title">Линия света в коридоре</h3>
+              <p class="work-desc">Осевая разметка и чистая геометрия.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS (Real 2GIS Reviews) -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head row reveal">
+          <div>
+            <span class="eyebrow">Отзывы · 2ГИС</span>
+            <h2 class="section-title">Репутация <em>5,0</em> на живых примерах</h2>
+          </div>
+          <p class="section-lead">Реальные отзывы клиентов Davidoff72 из 2ГИС — всего 53 оценки со средней 5,0 из 5.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-text">«Ребята молодцы! Оперативно приехали и сделали слив воды качественно и быстро, нашли место протечки, помогли с оформлением акта. Браво…»</p>
+            </div>
+            <div class="review-foot">
+              <span class="review-author">Людмила Смир…</span>
+              <span class="review-date">2ГИС · 13 марта 2026</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-text">«Очень советуем ребят, делают отлично, очень доброжелательные, делают нам потолки ещё с 2023г, доверяем им как родным людям, спасибо большое за вашу работу!»</p>
+            </div>
+            <div class="review-foot">
+              <span class="review-author">Дарья Каткявичене</span>
+              <span class="review-date">2ГИС · 17 ноября 2025</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-text">«Быстро, качественно натянули потолок, установили точечное освещение, благодарны за работу, будем обращаться еще…»</p>
+            </div>
+            <div class="review-foot">
+              <span class="review-author">Валентина Мих…</span>
+              <span class="review-date">2ГИС · 31 августа 2026</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-text">«Прекрасное решение затопленного натяжного потолка! Очень оперативно приехал сотрудник, всё быстро исправил и даже посоветовал много полезного…»</p>
+            </div>
+            <div class="review-foot">
+              <span class="review-author">Алиса Сыр</span>
+              <span class="review-date">2ГИС · 16 января 2026</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Вопросы</span>
+          <h2 class="section-title">Частые <em>детали</em> перед замером</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Насколько опустится потолок после монтажа?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div>
+                <p class="faq-answer">При ровном базовом перекрытии наш алюминиевый профиль позволяет сделать минимальный отступ всего 1,5 см. Если планируются встроенные точечные светильники, высота отступа зависит от цоколя выбранной лампы.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Сколько занимает установка и будет ли пыль?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div>
+                <p class="faq-answer">Стандартная комната обычно готова за несколько часов. Мы бережно относимся к мебели и ремонту, а по желанию выполняем полную уборку пыли после завершения работ — 70 ₽/м².</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Что делать, если затопили соседи сверху?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div>
+                <p class="faq-answer">Сразу выключите свет в этой комнате (автомат на щитке) и не пытайтесь проколоть полотно самостоятельно. Вызовите нас: аккуратно сольём воду, найдём место протечки, просушим и поможем с оформлением акта.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Вы работаете по договору и с выездом за город?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div>
+                <p class="faq-answer">Да, предоставляем официальный договор с печатью и 100% гарантию на монтаж и материал. Выезжаем на замер и установку как по Тюмени, так и за город.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS & FORM -->
+    <section class="section" id="contacts" style="background:var(--surface-alt);border-top:1px solid var(--line);">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Контакты</span>
+          <h2 class="section-title">Будем <em>на связи</em></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-row">
+              <div>
+                <small>Телефон · Тюмень</small>
+                <a href="tel:+73452744451" data-phone-link="true" class="val mono">+7 (3452) 74-44-51</a>
+              </div>
+              <button type="button" class="copy-mini" data-copy="+73452744451" data-copy-msg="Номер +7 (3452) 74-44-51 скопирован">Копировать</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <small>Электронная почта</small>
+                <span class="val" style="font-size:15.5px;">davidoffpotolki72@gmail.com</span>
+              </div>
+              <button type="button" class="copy-mini" data-copy="davidoffpotolki72@gmail.com" data-copy-msg="Почта скопирована">Копировать</button>
+            </div>
+
+            <div class="contact-row" style="border-bottom:0;padding-bottom:6px;">
+              <div>
+                <small>Адрес офиса / точка на карте</small>
+                <span class="val" style="font-size:16px;">г. Тюмень, ул. Коммунаров, 26</span>
+              </div>
+            </div>
+
+            <!-- Stylized Vector Map -->
+            <div class="map-box">
+              <svg viewBox="0 0 480 270" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема проезда: Тюмень, улица Коммунаров, 26">
+                <rect width="480" height="270" fill="#EBE7DF"/>
+                <rect x="30" y="20" width="105" height="65" rx="6" fill="#DED8CE"/>
+                <rect x="165" y="20" width="130" height="72" rx="6" fill="#DED8CE"/>
+                <rect x="325" y="20" width="125" height="80" rx="6" fill="#DED8CE"/>
+                <rect x="24" y="130" width="110" height="110" rx="6" fill="#DED8CE"/>
+                <rect x="288" y="160" width="160" height="86" rx="6" fill="#DED8CE"/>
+                <path d="M0 108 L480 185" stroke="#FFFFFF" stroke-width="14"/>
+                <path d="M135 0 L248 270" stroke="#FFFFFF" stroke-width="18"/>
+                <path d="M312 0 L276 270" stroke="#FFFFFF" stroke-width="9"/>
+                <text x="152" y="142" transform="rotate(9 152 142)" fill="#757068" font-family="Manrope, sans-serif" font-size="11" font-weight="600">ул. Коммунаров</text>
+                <text x="172" y="218" transform="rotate(67 172 218)" fill="#8C8880" font-family="Manrope, sans-serif" font-size="10">ул. Серова</text>
+                <circle class="map-pin" cx="240" cy="140" r="14" fill="rgba(194,83,47,0.35)"/>
+                <circle cx="240" cy="140" r="10" fill="#151412" stroke="#FFFFFF" stroke-width="3"/>
+                <rect x="256" y="122" width="136" height="32" rx="8" fill="#FFFFFF" stroke="rgba(21,20,18,0.12)"/>
+                <text x="268" y="142" fill="#151412" font-family="Manrope, sans-serif" font-size="11.5" font-weight="700">Davidoff72 · д. 26</text>
+              </svg>
+              <a class="map-link" href="https://2gis.ru/tyumen/search/Davidoff72" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС ↗</a>
+            </div>
+          </div>
+
+          <div class="form-card reveal">
+            <h3 class="serif" style="font-size:32px;margin:0 0 6px;line-height:1.1;">Записаться на бесплатный замер</h3>
+            <p style="margin:0 0 22px;font-size:14px;color:var(--ink-muted);">Оставьте номер — перезвоним для согласования времени и привезём образцы материалов.</p>
+
+            <form id="leadForm" novalidate>
+              <div class="calc-attached" id="calcAttached">
+                <button type="button" id="clearCalcBtn" aria-label="Убрать расчёт">×</button>
+                <strong style="display:block;margin-bottom:4px;">Прикреплён расчёт с калькулятора:</strong>
+                <span id="calcAttachedText" style="color:var(--ink-muted);"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="leadName">Ваше имя</label>
+                <input type="text" id="leadName" class="input" placeholder="Например, Алексей" autocomplete="name">
+              </div>
+
+              <div class="form-field">
+                <label for="leadPhone">Телефон *</label>
+                <input type="tel" id="leadPhone" class="input mono" placeholder="+7 (___) ___-__-__" inputmode="tel" autocomplete="tel" required>
+              </div>
+
+              <div class="form-field">
+                <label for="leadComment">Комментарий или адрес</label>
+                <textarea id="leadComment" class="input" placeholder="Квартира / район / желаемые сроки"></textarea>
+              </div>
+
+              <label class="consent">
+                <input type="checkbox" id="leadConsent" checked>
+                <span>Я согласен на обработку персональных данных согласно <button type="button" data-open-modal="privacyModal">политике конфиденциальности (152-ФЗ)</button>.</span>
+              </label>
+
+              <p class="form-err" id="leadErr"></p>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">Отправить заявку</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand">
+        <span class="brand-ring-wrap" style="width:36px;height:36px;" aria-hidden="true">
+          <span class="brand-ring"></span>
+          <span class="brand-core" style="width:30px;height:30px;font-size:15px;">D</span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" style="font-size:19px;">Davidoff<span>72</span></span>
+          <span class="brand-sub">г. Тюмень, ул. Коммунаров, 26</span>
+        </span>
+      </a>
+
+      <div class="footer-links">
+        <button type="button" style="background:transparent;border:0;padding:0;color:inherit;font-size:inherit;" data-open-modal="urgentModal">Срочный слив воды</button>
+        <button type="button" style="background:transparent;border:0;padding:0;color:inherit;font-size:inherit;" data-open-modal="privacyModal">Политика конфиденциальности</button>
+        <a href="tel:+73452744451" data-phone-link="true" class="mono">+7 (3452) 74-44-51</a>
+      </div>
+
+      <span style="font-size:12px;color:var(--ink-subtle);">© 2026 Davidoff72 · Демо-концепт</span>
+    </div>
+  </footer>
+
+  <!-- FIXED MOBILE BOTTOM BAR -->
+  <nav class="mobile-bar" aria-label="Быстрые действия">
+    <a href="tel:+73452744451" id="mobileCallBtn" data-phone-link="true" class="btn btn-outline">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Позвонить</span>
+    </a>
+    <a href="#calculator" class="btn btn-primary">
+      <span>Рассчитать</span>
+    </a>
+  </nav>
+
+  <!-- MODAL: Call Fallback Bottom Sheet -->
+  <div class="modal sheet" id="callSheet" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="callSheetTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <span class="eyebrow" style="margin-bottom:8px;">Прямая связь</span>
+      <h3 class="modal-title" id="callSheetTitle">Связь с Davidoff72</h3>
+      <p style="margin:0 0 18px;font-size:14px;color:var(--ink-muted);">На смартфоне звонок откроется напрямую. На компьютере или в окне предпросмотра удобнее скопировать номер или оставить обратный звонок.</p>
+      <div class="mono" style="font-size:22px;font-weight:500;padding:14px;background:var(--bg);border:1px solid var(--line);border-radius:14px;text-align:center;margin-bottom:14px;">+7 (3452) 74-44-51</div>
+      <div style="display:grid;gap:10px;">
+        <button type="button" class="btn btn-primary" style="width:100%;" data-copy="+73452744451" data-copy-msg="Номер +7 (3452) 74-44-51 скопирован">Скопировать номер</button>
+        <a href="tel:+73452744451" class="btn btn-outline" style="width:100%;">Открыть набор номера</a>
+        <button type="button" class="btn btn-outline" style="width:100%;" id="sheetToFormBtn">Заказать обратный звонок</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Urgent Water Drain -->
+  <div class="modal" id="urgentModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="urgentTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <span class="eyebrow" style="margin-bottom:8px;">Аварийный выезд</span>
+      <h3 class="modal-title" id="urgentTitle">Срочный слив воды</h3>
+      <p style="margin:0 0 18px;font-size:14px;color:var(--ink-muted);">Перед приездом отключите питание в затопленной комнате. Не прокалывайте полотно — мы аккуратно сольём воду и найдём источник протечки.</p>
+      <form id="urgentForm" novalidate>
+        <div class="form-field">
+          <label for="urgentPhone">Ваш телефон *</label>
+          <input type="tel" id="urgentPhone" class="input mono" placeholder="+7 (___) ___-__-__" inputmode="tel" required>
+        </div>
+        <div class="form-field">
+          <label for="urgentAddr">Улица / район</label>
+          <input type="text" id="urgentAddr" class="input" placeholder="Например, ул. Дружбы">
+        </div>
+        <label class="consent">
+          <input type="checkbox" id="urgentConsent" checked>
+          <span>Согласен на обработку данных (<button type="button" data-open-modal="privacyModal">152-ФЗ</button>).</span>
+        </label>
+        <p class="form-err" id="urgentErr"></p>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Вызвать мастера</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: Portfolio Lightbox -->
+  <div class="modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" style="width:min(620px,100%);">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <div id="lbVisual" style="border-radius:16px;overflow:hidden;margin-bottom:18px;background:var(--surface-alt);"></div>
+      <div class="mono" id="lbMeta" style="font-size:11px;color:var(--ink-subtle);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.08em;"></div>
+      <h3 class="modal-title" id="lbTitle" style="margin-right:0;"></h3>
+      <p id="lbInfo" style="margin:0 0 20px;font-size:14.5px;color:var(--ink-muted);line-height:1.6;"></p>
+      <a href="#calculator" class="btn btn-primary" style="width:100%;" data-close-modal>Рассчитать похожий потолок</a>
+    </div>
+  </div>
+
+  <!-- MODAL: Telegram Notification Preview -->
+  <div class="modal" id="tgModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="tgTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <span class="eyebrow" style="margin-bottom:8px;">Демо-режим</span>
+      <h3 class="modal-title" id="tgTitle">Заявка готова к отправке в Telegram</h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-muted);">В боевой версии сайта такое сообщение мгновенно приходит владельцу компании в Telegram-бот и на почту.</p>
+      <div class="tg-bubble" id="tgBubble"></div>
+      <button type="button" class="btn btn-primary" style="width:100%;" data-close-modal>Понятно, закрыть</button>
+    </div>
+  </div>
+
+  <!-- MODAL: Privacy Policy -->
+  <div class="modal" id="privacyModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="privTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+      <h3 class="modal-title" id="privTitle">Политика конфиденциальности (152-ФЗ)</h3>
+      <p style="font-size:14px;color:var(--ink-muted);line-height:1.65;">
+        Настоящий демонстрационный макет подготовлен для согласования концепции сайта Davidoff72. Перед коммерческим запуском на домене компании здесь размещаются реквизиты оператора персональных данных (ИП/ООО/самозанятый), порядок сбора, хранения, защиты и удаления контактных данных в соответствии с Федеральным законом № 152-ФЗ «О персональных данных».
+      </p>
+      <p style="font-size:14px;color:var(--ink-muted);line-height:1.65;">
+        В демо-версии введённые данные не передаются на сторонние серверы и не сохраняются — они отображаются только локально в окне предпросмотра заявки.
+      </p>
+      <button type="button" class="btn btn-primary" style="width:100%;margin-top:8px;" data-close-modal>Закрыть</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ---------- Utilities ---------- */
+      const $ = (sel, ctx = document) => ctx.querySelector(sel);
+      const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
+
+      const formatRub = (n) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = $('#toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+      }
+
+      function copyText(text, successMsg) {
+        const fallback = () => {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showToast(successMsg || 'Скопировано');
+          } catch (e) {
+            showToast('Не удалось скопировать: ' + text);
+          }
+          document.body.removeChild(ta);
+        };
+
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(successMsg || 'Скопировано');
+          }).catch(fallback);
+        } else {
+          fallback();
+        }
+      }
+
+      /* ---------- Header Scroll & Progress Bar ---------- */
+      const header = $('#header');
+      const progress = $('#scrollProgress');
+      function onScroll() {
+        const y = window.scrollY || 0;
+        if (header) header.classList.toggle('scrolled', y > 16);
+        if (progress) {
+          const max = document.documentElement.scrollHeight - window.innerHeight;
+          progress.style.width = (max > 0 ? Math.min(100, (y / max) * 100) : 0) + '%';
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* ---------- Mobile Drawer ---------- */
+      const drawer = $('#mobileDrawer');
+      const burger = $('#burgerBtn');
+      function setDrawer(open) {
+        if (!drawer || !burger) return;
+        drawer.classList.toggle('open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
+        burger.setAttribute('aria-expanded', String(open));
+      }
+      if (burger) burger.addEventListener('click', () => setDrawer(!drawer.classList.contains('open')));
+      $$('[data-close-drawer]').forEach((el) => el.addEventListener('click', () => setDrawer(false)));
+
+      /* ---------- Modals ---------- */
+      function openModal(id) {
+        const m = document.getElementById(id);
+        if (!m) return;
+        $$('.modal.open').forEach((other) => {
+          if (other !== m) {
+            other.classList.remove('open');
+            other.setAttribute('aria-hidden', 'true');
+          }
+        });
+        m.classList.add('open');
+        m.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeAllModals() {
+        $$('.modal.open').forEach((m) => {
+          m.classList.remove('open');
+          m.setAttribute('aria-hidden', 'true');
+        });
+      }
+
+      $$('[data-open-modal]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          const target = btn.getAttribute('data-open-modal');
+          if (target) {
+            e.preventDefault();
+            openModal(target);
+          }
+        });
+      });
+
+      $$('[data-close-modal]').forEach((btn) => btn.addEventListener('click', closeAllModals));
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeAllModals();
+          setDrawer(false);
+        }
+      });
+
+      /* ---------- Copy buttons ---------- */
+      $$('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          copyText(btn.getAttribute('data-copy'), btn.getAttribute('data-copy-msg'));
+        });
+      });
+
+      /* ---------- Smart Phone Call Handler ---------- */
+      function isLikelyPhone() {
+        const ua = navigator.userAgent || '';
+        return /Android|iPhone|iPod|IEMobile|Opera Mini/i.test(ua) && window.innerWidth < 900;
+      }
+
+      function isInIframe() {
+        try {
+          return window.self !== window.top;
+        } catch (e) {
+          return true;
+        }
+      }
+
+      $$('[data-phone-link="true"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          if (isInIframe() || !isLikelyPhone()) {
+            e.preventDefault();
+            openModal('callSheet');
+          }
+        });
+      });
+
+      const sheetToFormBtn = $('#sheetToFormBtn');
+      if (sheetToFormBtn) {
+        sheetToFormBtn.addEventListener('click', () => {
+          closeAllModals();
+          const contacts = $('#contacts');
+          if (contacts) contacts.scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => {
+            const inp = $('#leadPhone');
+            if (inp) inp.focus({ preventScroll: true });
+          }, 500);
+        });
+      }
+
+      /* ---------- Hero Lighting Simulator ---------- */
+      const stage = $('#stageViewport');
+      const sceneLabel = $('#sceneLabel');
+      $$('.scene-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          $$('.scene-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          if (stage) stage.setAttribute('data-scene', btn.getAttribute('data-scene-target'));
+          if (sceneLabel) sceneLabel.textContent = btn.getAttribute('data-scene-label');
+        });
+      });
+
+      /* ---------- Reveal & Count-Up ---------- */
+      const revealEls = $$('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        revealEls.forEach((el) => io.observe(el));
+        setTimeout(() => {
+          revealEls.forEach((el) => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 1.1) el.classList.add('visible');
+          });
+        }, 1600);
+      } else {
+        revealEls.forEach((el) => el.classList.add('visible'));
+      }
+
+      function runCountUp(el) {
+        const target = parseFloat(el.getAttribute('data-target'));
+        const dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+        if (Number.isNaN(target)) return;
+        const start = performance.now();
+        const dur = 950;
+        function tick(now) {
+          const t = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - t, 3);
+          const val = target * eased;
+          el.textContent = val.toFixed(dec).replace('.', ',');
+          if (t < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      }
+
+      const counters = $$('.countup');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const cio = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              runCountUp(entry.target);
+              cio.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        counters.forEach((c) => cio.observe(c));
+      }
+
+      /* ---------- Comparison Slider ---------- */
+      const compareWrap = $('#compareWrap');
+      const compareGood = $('#compareGood');
+      const compareHandle = $('#compareHandle');
+      const compareRange = $('#compareRange');
+
+      function setCompare(pct) {
+        const clamped = Math.max(5, Math.min(95, pct));
+        if (compareGood) compareGood.style.clipPath = 'inset(0 ' + (100 - clamped) + '% 0 0)';
+        if (compareHandle) compareHandle.style.left = clamped + '%';
+        if (compareRange) compareRange.value = Math.round(clamped);
+      }
+
+      if (compareRange) {
+        compareRange.addEventListener('input', () => setCompare(Number(compareRange.value)));
+      }
+
+      if (compareWrap) {
+        let dragging = false;
+        const moveFromClientX = (x) => {
+          const rect = compareWrap.getBoundingClientRect();
+          const pct = ((x - rect.left) / rect.width) * 100;
+          setCompare(pct);
+        };
+        compareWrap.addEventListener('pointerdown', (e) => {
+          dragging = true;
+          try { compareWrap.setPointerCapture(e.pointerId); } catch (_) {}
+          moveFromClientX(e.clientX);
+        });
+        compareWrap.addEventListener('pointermove', (e) => {
+          if (!dragging) return;
+          moveFromClientX(e.clientX);
+        });
+        compareWrap.addEventListener('pointerup', () => { dragging = false; });
+        compareWrap.addEventListener('pointercancel', () => { dragging = false; });
+      }
+      setCompare(50);
+
+      /* ---------- Interactive Calculator ---------- */
+      const calcState = {
+        area: 20,
+        materialPrice: 300,
+        materialName: 'Матовый ПВХ',
+        profilePerimPrice: 0,
+        profileName: 'Алюминий 1,5 см',
+        corners: 4,
+        spots: 6,
+        chandeliers: 1,
+        pipes: 1,
+        clean: true,
+        electric: false,
+        suburb: false,
+        attachedSummary: ''
+      };
+
+      const calcArea = $('#calcArea');
+      const areaVal = $('#areaVal');
+      const calcTotal = $('#calcTotal');
+      let lastTotalText = '';
+
+      function updateCalc() {
+        const perimeter = Math.ceil(4 * Math.sqrt(calcState.area) * 1.08);
+        const baseSum = calcState.area * calcState.materialPrice;
+        const profileSum = perimeter * calcState.profilePerimPrice;
+        const extraCorners = Math.max(0, calcState.corners - 4);
+        const nodesSum =
+          extraCorners * 250 +
+          calcState.spots * 450 +
+          calcState.chandeliers * 900 +
+          calcState.pipes * 500;
+        const extrasSum =
+          (calcState.clean ? calcState.area * 70 : 0) +
+          (calcState.electric ? 2500 : 0) +
+          (calcState.suburb ? 1000 : 0);
+
+        const total = baseSum + profileSum + nodesSum + extrasSum;
+
+        if (areaVal) areaVal.textContent = calcState.area;
+        $('#sumBase').textContent = formatRub(baseSum);
+        $('#sumProfile').textContent = formatRub(profileSum);
+        $('#sumNodes').textContent = formatRub(nodesSum);
+        $('#sumExtras').textContent = formatRub(extrasSum);
+
+        const nextText = formatRub(total);
+        if (calcTotal && nextText !== lastTotalText) {
+          calcTotal.textContent = nextText;
+          calcTotal.classList.add('pulse');
+          setTimeout(() => calcTotal.classList.remove('pulse'), 140);
+          lastTotalText = nextText;
+        }
+
+        calcState.total = total;
+      }
+
+      if (calcArea) {
+        calcArea.addEventListener('input', () => {
+          calcState.area = Number(calcArea.value);
+          updateCalc();
+        });
+      }
+
+      $$('[data-area]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const v = Number(btn.getAttribute('data-area'));
+          calcState.area = v;
+          if (calcArea) calcArea.value = v;
+          updateCalc();
+        });
+      });
+
+      $$('#materialOpts .opt-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          $$('#materialOpts .opt-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          calcState.materialPrice = Number(btn.getAttribute('data-price'));
+          calcState.materialName = btn.getAttribute('data-name');
+          updateCalc();
+        });
+      });
+
+      $$('#profileOpts .opt-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          $$('#profileOpts .opt-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          calcState.profilePerimPrice = Number(btn.getAttribute('data-mult'));
+          calcState.profileName = btn.getAttribute('data-name');
+          updateCalc();
+        });
+      });
+
+      const limits = {
+        corners: [4, 24, '#outCorners'],
+        spots: [0, 40, '#outSpots'],
+        chandeliers: [0, 10, '#outChandeliers'],
+        pipes: [0, 12, '#outPipes']
+      };
+
+      $$('[data-step]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-step');
+          const dir = Number(btn.getAttribute('data-dir'));
+          const cfg = limits[key];
+          if (!cfg) return;
+          const [min, max, outSel] = cfg;
+          calcState[key] = Math.max(min, Math.min(max, calcState[key] + dir));
+          const out = $(outSel);
+          if (out) out.textContent = calcState[key];
+          updateCalc();
+        });
+      });
+
+      $('#optClean').addEventListener('change', (e) => { calcState.clean = e.target.checked; updateCalc(); });
+      $('#optElectric').addEventListener('change', (e) => { calcState.electric = e.target.checked; updateCalc(); });
+      $('#optSuburb').addEventListener('change', (e) => { calcState.suburb = e.target.checked; updateCalc(); });
+
+      updateCalc();
+
+      const applyCalcBtn = $('#applyCalcBtn');
+      const calcAttached = $('#calcAttached');
+      const calcAttachedText = $('#calcAttachedText');
+      const clearCalcBtn = $('#clearCalcBtn');
+
+      if (applyCalcBtn) {
+        applyCalcBtn.addEventListener('click', () => {
+          const summary =
+            calcState.area + ' м² · ' + calcState.materialName + ' · ' + calcState.profileName + ' · ' +
+            'углы: ' + calcState.corners + ', светильники: ' + calcState.spots +
+            ', люстры: ' + calcState.chandeliers + ', трубы: ' + calcState.pipes +
+            (calcState.clean ? ', уборка' : '') +
+            (calcState.electric ? ', электрика' : '') +
+            (calcState.suburb ? ', за город' : '') +
+            ' · ≈ ' + formatRub(calcState.total);
+          calcState.attachedSummary = summary;
+          if (calcAttachedText) calcAttachedText.textContent = summary;
+          if (calcAttached) calcAttached.classList.add('show');
+          $('#contacts').scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => $('#leadPhone').focus({ preventScroll: true }), 500);
+        });
+      }
+
+      if (clearCalcBtn) {
+        clearCalcBtn.addEventListener('click', () => {
+          calcState.attachedSummary = '';
+          calcAttached.classList.remove('show');
+        });
+      }
+
+      /* ---------- Portfolio Filters & Lightbox ---------- */
+      $$('.filter-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const f = tab.getAttribute('data-filter');
+          $$('.filter-tab').forEach((t) => t.classList.remove('active'));
+          tab.classList.add('active');
+          $$('.work-card').forEach((card) => {
+            const match = f === 'all' || card.getAttribute('data-cat') === f;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      $$('.work-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          const thumb = $('.work-thumb', card);
+          $('#lbVisual').innerHTML = thumb ? thumb.innerHTML : '';
+          $('#lbMeta').textContent = card.getAttribute('data-meta') || '';
+          $('#lbTitle').textContent = card.getAttribute('data-title') || '';
+          $('#lbInfo').textContent = card.getAttribute('data-info') || '';
+          openModal('lightboxModal');
+        });
+      });
+
+      /* ---------- FAQ Accordion ---------- */
+      $$('.faq-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const willOpen = !item.classList.contains('open');
+          $$('.faq-item').forEach((i) => {
+            i.classList.remove('open');
+            $('.faq-trigger', i).setAttribute('aria-expanded', 'false');
+          });
+          if (willOpen) {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* ---------- Russian Phone Mask ---------- */
+      function formatRuPhone(raw) {
+        let digits = raw.replace(/\D/g, '');
+        if (!digits) return '';
+        if (digits[0] === '8') digits = '7' + digits.slice(1);
+        if (digits[0] !== '7') digits = '7' + digits;
+        digits = digits.slice(0, 11);
+
+        let out = '+7';
+        if (digits.length > 1) out += ' (' + digits.slice(1, 4);
+        if (digits.length >= 4) out += ')';
+        if (digits.length > 4) out += ' ' + digits.slice(4, 7);
+        if (digits.length > 7) out += '-' + digits.slice(7, 9);
+        if (digits.length > 9) out += '-' + digits.slice(9, 11);
+        return out;
+      }
+
+      ['#leadPhone', '#urgentPhone'].forEach((sel) => {
+        const inp = $(sel);
+        if (!inp) return;
+        inp.addEventListener('input', () => {
+          inp.value = formatRuPhone(inp.value);
+        });
+        inp.addEventListener('focus', () => {
+          if (!inp.value) inp.value = '+7 (';
+        });
+        inp.addEventListener('blur', () => {
+          if (inp.value === '+7 (' || inp.value === '+7') inp.value = '';
+        });
+      });
+
+      /* ---------- Forms (Demo Telegram Preview) ---------- */
+      function showTgPreview(text) {
+        $('#tgBubble').textContent = text;
+        openModal('tgModal');
+      }
+
+      const leadForm = $('#leadForm');
+      if (leadForm) {
+        leadForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = $('#leadName').value.trim() || 'Не указано';
+          const phone = $('#leadPhone').value.trim();
+          const digits = phone.replace(/\D/g, '');
+          const comment = $('#leadComment').value.trim() || '—';
+          const consent = $('#leadConsent').checked;
+          const err = $('#leadErr');
+
+          if (digits.length !== 11) {
+            err.textContent = 'Введите корректный номер телефона (11 цифр).';
+            err.classList.add('show');
+            return;
+          }
+          if (!consent) {
+            err.textContent = 'Подтвердите согласие на обработку персональных данных.';
+            err.classList.add('show');
+            return;
+          }
+          err.classList.remove('show');
+
+          const msg =
+            'Новая заявка на замер (Davidoff72)\n' +
+            'Имя: ' + name + '\n' +
+            'Телефон: ' + phone + '\n' +
+            'Комментарий: ' + comment +
+            (calcState.attachedSummary ? '\n\nРасчёт: ' + calcState.attachedSummary : '');
+
+          leadForm.reset();
+          $('#leadConsent').checked = true;
+          calcState.attachedSummary = '';
+          if (calcAttached) calcAttached.classList.remove('show');
+          showTgPreview(msg);
+        });
+      }
+
+      const urgentForm = $('#urgentForm');
+      if (urgentForm) {
+        urgentForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const phone = $('#urgentPhone').value.trim();
+          const digits = phone.replace(/\D/g, '');
+          const addr = $('#urgentAddr').value.trim() || 'Уточнить по телефону';
+          const consent = $('#urgentConsent').checked;
+          const err = $('#urgentErr');
+
+          if (digits.length !== 11) {
+            err.textContent = 'Введите корректный номер телефона (11 цифр).';
+            err.classList.add('show');
+            return;
+          }
+          if (!consent) {
+            err.textContent = 'Подтвердите согласие на обработку данных.';
+            err.classList.add('show');
+            return;
+          }
+          err.classList.remove('show');
+
+          const msg =
+            'СРОЧНЫЙ СЛИВ ВОДЫ (Davidoff72)\n' +
+            'Телефон: ' + phone + '\n' +
+            'Адрес / район: ' + addr;
+
+          urgentForm.reset();
+          $('#urgentConsent').checked = true;
+          showTgPreview(msg);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
